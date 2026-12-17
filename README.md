@@ -1,4 +1,4 @@
-# PathFlow: A Motion-Aware Prototyping Framework for Microscopic Pathology Video Classification
+# MicroFlow: A Motion-Aware Prototyping Framework for Microscopic Pathology Video Classification
 
 ## Overview
 
@@ -324,8 +324,8 @@ Output: The predicted class Normal, Adenoma or Malignant and the model's confide
 If you use this code in your research, please cite:
 
 ```bibtex
-@article{PathFlow2026,
-  title={PathFlow:  A Motion-Aware Prototyping Framework for Microscopic Pathology Video Classification},
+@article{MicroFloww2026,
+  title={MicroFlow:  A Motion-Aware Prototyping Framework for Microscopic Pathology Video Classification},
   author={Your Name},
   journal={Your Journal},
   year={2026}
